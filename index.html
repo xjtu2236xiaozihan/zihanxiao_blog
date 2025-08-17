@@ -5,11 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zihan Xiao's Blog</title>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="nav-logo">Zihan Xiao</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#posts">Posts</a></li>
+            </ul>
+        </div>
+    </nav>
+
     <header class="hero">
+        <div class="aurora-container"></div>
         <div class="hero-content" data-aos="fade-down">
             <h1 class="hero-title">Zihan Xiao's Blog</h1>
             <p class="hero-subtitle">A journey of code, creativity, and everything in between.</p>
@@ -28,11 +41,14 @@
         <section id="posts" class="posts-section">
             <h2 class="section-title" data-aos="fade-up">Latest Posts</h2>
             <div class="posts-grid">
-                <article class="post-card" data-aos="fade-up" data-aos-delay="100">
-                    <img src="https://placehold.co/600x400/8e44ad/ffffff?text=Post+Image" alt="Post Image" class="post-image">
+                <article class="post-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://placehold.co/800x400/8e44ad/ffffff?text=Featured+Post" alt="Post Image" class="post-image">
                     <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-category">Featured</span>
+                        </div>
                         <h3 class="post-title">My First Blog Post</h3>
-                        <p class="post-excerpt">This is a short summary of my very first blog post. I'm excited to start this journey and share my knowledge with the world.</p>
+                        <p class="post-excerpt">This is a short summary of my very first blog post. I'm excited to start this journey and share my knowledge with the world. This featured post has a bit more text to show how it looks.</p>
                         <a href="#" class="post-link">Read More &rarr;</a>
                     </div>
                 </article>
@@ -41,7 +57,7 @@
                     <img src="https://placehold.co/600x400/3498db/ffffff?text=Post+Image" alt="Post Image" class="post-image">
                     <div class="post-content">
                         <h3 class="post-title">The Power of CSS Animations</h3>
-                        <p class="post-excerpt">Exploring the magic of CSS animations and how they can bring a website to life. Let's dive into some cool effects!</p>
+                        <p class="post-excerpt">Exploring the magic of CSS animations and how they can bring a website to life.</p>
                         <a href="#" class="post-link">Read More &rarr;</a>
                     </div>
                 </article>
@@ -50,7 +66,7 @@
                     <img src="https://placehold.co/600x400/2ecc71/ffffff?text=Post+Image" alt="Post Image" class="post-image">
                     <div class="post-content">
                         <h3 class="post-title">Getting Started with GitHub Pages</h3>
-                        <p class="post-excerpt">A step-by-step guide on how to deploy your first static website using the powerful and free GitHub Pages service.</p>
+                        <p class="post-excerpt">A step-by-step guide on how to deploy your first static website.</p>
                         <a href="#" class="post-link">Read More &rarr;</a>
                     </div>
                 </article>
@@ -59,6 +75,11 @@
     </main>
 
     <footer class="footer">
+        <div class="social-links">
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
         <p>&copy; 2024 Zihan Xiao. All Rights Reserved.</p>
     </footer>
 
